@@ -7,4 +7,4 @@ resources:
 images:
 - name: api
   newName: ghcr.io/omardami7/plateforme-devops
-  newTag: de8f3c79
+  newTag: b090d8ce
