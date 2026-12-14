@@ -5,8 +5,8 @@ resources:
   - ../../base
 images:
   - name: api
-    newName: api
-    newTag: initial
+    newName: ghcr.io/omardami7/plateforme-devops
+    newTag: de8f3c79
 replicas:
   - name: api
     count: 2
