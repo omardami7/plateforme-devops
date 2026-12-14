@@ -24,6 +24,10 @@ spec:
             httpGet:
               path: /healthz
               port: http
+          envFrom:
+            - secretRef:
+                name: api-secret
+                optional: true
           resources:
             requests:
               cpu: 50m
